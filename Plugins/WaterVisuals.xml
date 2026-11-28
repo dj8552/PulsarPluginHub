@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>Strategic-Developments/WaterVisuals</Id>
+  <FriendlyName>Water Visuals</FriendlyName>
+  <Author>Strategic Developments</Author>
+  <Tooltip>A water mod shader to improve water visuals.</Tooltip>
+  <Description></Description>
+  <Commit>97eaa56575f45a7370ec6a19c68999f75e5c0fb4</Commit>
+</PluginData>
